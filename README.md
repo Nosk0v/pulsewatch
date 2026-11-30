@@ -80,6 +80,8 @@ make up
 
 The API listens on `http://localhost:8080`; PostgreSQL listens on `localhost:5432`. When `DATABASE_URL` is set, the API uses PostgreSQL; without it, it uses the in-memory store for quick local development.
 
+Prometheus is available at `http://localhost:9090`. Grafana is available at `http://localhost:3000` with a provisioned PulseWatch dashboard; local credentials are `admin` / `admin` by default. Set `GRAFANA_ADMIN_PASSWORD` before `make up` to use another password.
+
 To stop the stack:
 
 ```bash
@@ -111,6 +113,7 @@ Prometheus can scrape `GET /metrics`. PulseWatch exports standard Go process met
 - [x] Scheduled checks and background worker
 - [ ] Check history and pagination
 - [ ] Docker Compose, metrics, and Grafana dashboard
+- [x] Docker Compose, Prometheus metrics, and Grafana dashboard
 
 ## Development
 
